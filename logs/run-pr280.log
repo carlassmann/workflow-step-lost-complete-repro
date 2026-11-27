@@ -1,0 +1,33 @@
+t+0.5min {"stepRuns":["first"],"workflow":{"running":[{"args":{"name":"first"},"argsSize":14,"functionType":"mutation","handle":"function://m42a6xb88wbqvng2jht1eq1r6x8k0gt6#repro:step","inProgress":true,"kind":"function","name":"repro:step","startedAt":1795780917279,"workId":"k17f61z4tcbg063r81jshyf4e98k0jya"}],"type":"inProgress"}}
+t+1.0min {"stepRuns":["first"],"workflow":{"running":[{"args":{"name":"first"},"argsSize":14,"functionType":"mutation","handle":"function://m42a6xb88wbqvng2jht1eq1r6x8k0gt6#repro:step","inProgress":true,"kind":"function","name":"repro:step","startedAt":1795780917279,"workId":"k17f61z4tcbg063r81jshyf4e98k0jya"}],"type":"inProgress"}}
+t+1.5min {"stepRuns":["first"],"workflow":{"running":[{"args":{"name":"first"},"argsSize":14,"functionType":"mutation","handle":"function://m42a6xb88wbqvng2jht1eq1r6x8k0gt6#repro:step","inProgress":true,"kind":"function","name":"repro:step","startedAt":1795780917279,"workId":"k17f61z4tcbg063r81jshyf4e98k0jya"}],"type":"inProgress"}}
+t+2.0min {"stepRuns":["first"],"workflow":{"running":[{"args":{"name":"first"},"argsSize":14,"functionType":"mutation","handle":"function://m42a6xb88wbqvng2jht1eq1r6x8k0gt6#repro:step","inProgress":true,"kind":"function","name":"repro:step","startedAt":1795780917279,"workId":"k17f61z4tcbg063r81jshyf4e98k0jya"}],"type":"inProgress"}}
+t+2.5min {"stepRuns":["first"],"workflow":{"running":[{"args":{"name":"first"},"argsSize":14,"functionType":"mutation","handle":"function://m42a6xb88wbqvng2jht1eq1r6x8k0gt6#repro:step","inProgress":true,"kind":"function","name":"repro:step","startedAt":1795780917279,"workId":"k17f61z4tcbg063r81jshyf4e98k0jya"}],"type":"inProgress"}}
+t+3.0min {"stepRuns":["first"],"workflow":{"running":[{"args":{"name":"first"},"argsSize":14,"functionType":"mutation","handle":"function://m42a6xb88wbqvng2jht1eq1r6x8k0gt6#repro:step","inProgress":true,"kind":"function","name":"repro:step","startedAt":1795780917279,"workId":"k17f61z4tcbg063r81jshyf4e98k0jya"}],"type":"inProgress"}}
+t+3.5min {"stepRuns":["first"],"workflow":{"running":[{"args":{"name":"first"},"argsSize":14,"functionType":"mutation","handle":"function://m42a6xb88wbqvng2jht1eq1r6x8k0gt6#repro:step","inProgress":true,"kind":"function","name":"repro:step","startedAt":1795780917279,"workId":"k17f61z4tcbg063r81jshyf4e98k0jya"}],"type":"inProgress"}}
+t+4.0min {"stepRuns":["first"],"workflow":{"running":[{"args":{"name":"first"},"argsSize":14,"functionType":"mutation","handle":"function://m42a6xb88wbqvng2jht1eq1r6x8k0gt6#repro:step","inProgress":true,"kind":"function","name":"repro:step","startedAt":1795780917279,"workId":"k17f61z4tcbg063r81jshyf4e98k0jya"}],"type":"inProgress"}}
+t+4.5min {"stepRuns":["first"],"workflow":{"running":[{"args":{"name":"first"},"argsSize":14,"functionType":"mutation","handle":"function://m42a6xb88wbqvng2jht1eq1r6x8k0gt6#repro:step","inProgress":true,"kind":"function","name":"repro:step","startedAt":1795780917279,"workId":"k17f61z4tcbg063r81jshyf4e98k0jya"}],"type":"inProgress"}}
+t+5.0min {"stepRuns":["first"],"workflow":{"running":[{"args":{"name":"first"},"argsSize":14,"functionType":"mutation","handle":"function://m42a6xb88wbqvng2jht1eq1r6x8k0gt6#repro:step","inProgress":true,"kind":"function","name":"repro:step","startedAt":1795780917279,"workId":"k17f61z4tcbg063r81jshyf4e98k0jya"}],"type":"inProgress"}}
+t+5.5min {"stepRuns":["first"],"workflow":{"running":[{"args":{"name":"first"},"argsSize":14,"functionType":"mutation","handle":"function://m42a6xb88wbqvng2jht1eq1r6x8k0gt6#repro:step","inProgress":true,"kind":"function","name":"repro:step","startedAt":1795780917279,"workId":"k17f61z4tcbg063r81jshyf4e98k0jya"}],"type":"inProgress"}}
+t+6.0min {"stepRuns":["first"],"workflow":{"running":[{"args":{"name":"first"},"argsSize":14,"functionType":"mutation","handle":"function://m42a6xb88wbqvng2jht1eq1r6x8k0gt6#repro:step","inProgress":true,"kind":"function","name":"repro:step","startedAt":1795780917279,"workId":"k17f61z4tcbg063r81jshyf4e98k0jya"}],"type":"inProgress"}}
+t+6.5min {"stepRuns":["first"],"workflow":{"running":[{"args":{"name":"first"},"argsSize":14,"functionType":"mutation","handle":"function://m42a6xb88wbqvng2jht1eq1r6x8k0gt6#repro:step","inProgress":true,"kind":"function","name":"repro:step","startedAt":1795780917279,"workId":"k17f61z4tcbg063r81jshyf4e98k0jya"}],"type":"inProgress"}}
+t+7.0min {"stepRuns":["first"],"workflow":{"running":[{"args":{"name":"first"},"argsSize":14,"functionType":"mutation","handle":"function://m42a6xb88wbqvng2jht1eq1r6x8k0gt6#repro:step","inProgress":true,"kind":"function","name":"repro:step","startedAt":1795780917279,"workId":"k17f61z4tcbg063r81jshyf4e98k0jya"}],"type":"inProgress"}}
+t+7.5min {"stepRuns":["first"],"workflow":{"running":[{"args":{"name":"first"},"argsSize":14,"functionType":"mutation","handle":"function://m42a6xb88wbqvng2jht1eq1r6x8k0gt6#repro:step","inProgress":true,"kind":"function","name":"repro:step","startedAt":1795780917279,"workId":"k17f61z4tcbg063r81jshyf4e98k0jya"}],"type":"inProgress"}}
+t+8.0min {"stepRuns":["first"],"workflow":{"running":[{"args":{"name":"first"},"argsSize":14,"functionType":"mutation","handle":"function://m42a6xb88wbqvng2jht1eq1r6x8k0gt6#repro:step","inProgress":true,"kind":"function","name":"repro:step","startedAt":1795780917279,"workId":"k17f61z4tcbg063r81jshyf4e98k0jya"}],"type":"inProgress"}}
+
+dead letters: [
+  {
+    "attempt": 0,
+    "deadLetteredAt": 1795781217786.841,
+    "error": "Uncaught Error: injected: simulated platform error in complete\n    at handler (../../node_modules/@convex-dev/workpool/src/component/complete.ts:241:3)\n",
+    "fnName": "repro:step",
+    "id": "j57bk2ywm490nd34frydnyb0dd8k1b9w",
+    "resultAvailable": true,
+    "workId": "k17f61z4tcbg063r81jshyf4e98k0jya"
+  }
+]
+
+workpool scheduled functions:
+  2026-11-27T12:06:57.680Z recovery.js:recover success
+  2026-11-27T12:01:57.583Z complete.js:complete failed: Uncaught Error: injected: simulated platform error in complete
+  2026-11-27T12:01:57.479Z worker.js:runMutationWrapper success
